@@ -1,0 +1,7 @@
+=SUMIFS(E:E, A:A, "APARRI, CAGAYAN", B:B, ">=1991", B:B, "<=2020", E:E, "<>-999", C:C, 1)/30
+
+Rewrite seasonal using monthly.csv. Copy the same logic for the calculations in annual for rainfall and temperature (min/max). However, the sasonal function should only output one CSV file for both rainfall and temperature. The seasonal CSV will have the following column headers: station_name, season, total_rainfall, mean_rainfall, mean_tmax, mean_tmin. To calculate for total_rainfall, take the sum of all rainfall values of a particular three month pattern. For example, the sum of all DJF (December1991-January-February) of Appari Cagay. Take note of season and season year to account for December month.
+
+Apply the same missingCount logic.
+
+30.93545546	23.44657025
